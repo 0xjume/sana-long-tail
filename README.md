@@ -30,6 +30,8 @@ The same share is tokenized by many issuers (Sunrise, xStocks, Ondo, Robinhood, 
 
 Any Solana wallet, or your own: its value, its realized and unrealized profit, its largest holdings, and a verdict on each of its 10 largest tokens, from CoinGecko's Solana wallet data.
 
+![Sana Computer checking a trader's wallet: about $3.59M across 995 tokens, $1.30B of realized profit, and none of its 10 largest tokens flagged](images/computer-wallet.webp)
+
 
 ### More you can ask
 
