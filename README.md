@@ -47,31 +47,44 @@ The check appears on every token page, in the swap ticket before you sign, and a
   <img src="images/check-stock.webp" width="49%" alt="NVDA across issuers: twelve tokenized versions against the median price, Sana's version at +0.26%, thin and mismatched versions set aside" />
 </p>
 
-### Smart money
+### Inside the Sana app
 
-On token pages and check pages: what the top 10 traders made, how much the largest wallets hold, and how the number of holders moved this week. Each trader links to their wallet check, so you can see what a profitable wallet holds before copying it.
+The same CoinGecko checks are built into the wallet app itself, where people actually buy, so they see them at the moment it matters.
 
-### Price check on every swap
+#### Token pages
 
-Every swap quote is compared with CoinGecko's on-chain price. A gap of more than 3% is flagged before you sign.
+Every crypto token's page shows the verdict right under the chart, with GeckoTerminal's score and a link to share the check. Below it, **smart money**: what the top 10 traders made, how the number of holders moved this week, how much the largest wallets hold, and each top trader's realized profit. Each trader links to their wallet check, so you can see what a profitable wallet holds before copying it.
 
-### Check my wallet, and a wallet watch
+<img src="images/app-smart-money.webp" width="60%" alt="Token page for JUP: Looks OK, GeckoTerminal score 90/100, and smart money: the top 10 traders made $501M, holders -0.1% this week, the largest wallet holds 25%" />
 
-- **Check my wallet:** one tap checks every crypto token you hold, with the risky ones first and your profit or loss on each.
-- **Wallet watch:** Sana re-checks your largest tokens every six hours and tells you when one is newly flagged.
+#### The swap
 
-### Sana Computer, the AI assistant
+Before you sign a swap, the quote is compared with CoinGecko's on-chain price and shown as **vs. market (CoinGecko)**. A gap of more than 3% is flagged with a warning to try a smaller amount or check the token first.
 
-Ask in plain words and it answers from CoinGecko's data, with a link to the public check page:
+![Token page for JUP with the swap ticket: 25 USDC to JUP, and the price check row "vs. market (CoinGecko): 0.06% above"](images/app-token-swap.webp)
 
-- "Is this token safe?": the safety card, plus what smart money is doing.
-- "Check my wallet" or "Is this trader worth copying?": holdings, profit and verdicts.
-- "Which NVDA token tracks the share price?": the stock comparison.
-- "Why did it move?": price, volume, buys against sells and news from CoinGecko, with numbered sources.
+#### Holdings: check my wallet, and a wallet watch
 
-Its optional automatic buys check the token first: a token rated Risky or Be careful is never bought without you, and a buy whose price is more than 5% off CoinGecko's is refused.
+- **Check my wallet:** one tap checks every crypto token you hold, with the risky ones first, the main reason for each, and your profit or loss on each token.
+- **Wallet watch:** after the check, one more tap asks Sana to keep watching. It re-checks your largest tokens every six hours and tells you when one is newly flagged.
 
-Wherever this data appears, Sana says **Data by CoinGecko API**.
+![Check my wallet on Holdings: JUP, Looks OK, "Nothing worrying in CoinGecko's data"](images/app-check-my-wallet.webp)
+
+#### Sana Computer, the AI assistant
+
+Ask in plain words and it answers from CoinGecko's data, shows the result as a card, and links the public check page to share:
+
+| You ask | It answers with |
+| --- | --- |
+| "Is this token safe?" | The safety card, plus a line on smart money |
+| "Check my wallet", "Is this trader worth copying?" | Holdings, profit and a verdict per token |
+| "Which NVDA token tracks the share price?" | The stock comparison across issuers |
+| "Why did it move?" | Price, volume, buys against sells and news from CoinGecko, with numbered sources |
+| "Tell me if anything in my wallet turns risky" | A wallet watch routine |
+
+**Safer automatic buys.** Sana Computer can run automatic buys from an optional agent wallet. Before each buy it checks the token: one rated Risky or Be careful is never bought without you, and a buy whose price is more than 5% off CoinGecko's is refused. Sells are never blocked.
+
+Wherever this data appears, in the app or on the public pages, Sana says **Data by CoinGecko API**.
 
 ---
 
