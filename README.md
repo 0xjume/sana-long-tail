@@ -6,6 +6,7 @@ On Solana, anyone can launch a token in seconds, and the same stock is tokenized
 
 - **Live app:** [sana.money](https://sana.money)
 - **The same checks without an account:** [sana.money/check](https://sana.money/check)
+- **Thread on X:** [x.com/sanafionchain/status/2132336067743531098](https://x.com/sanafionchain/status/2132336067743531098)
 - **Demo video:** _link added at submission_
 
 > This repository documents the hackathon entry. Sana's application code is private, so this repo holds the write-up and screenshots only. Everything described here can be tried on the live site.
