@@ -79,8 +79,9 @@ Established tokens (listed on CoinGecko, verified by Jupiter, with deep liquidit
 | **Wallet** (`/check/wallet/<address>`) | Any Solana wallet's holdings, profit, and a verdict on its largest tokens. Never indexed by search engines |
 
 <p>
-  <img src="images/check-token.webp" width="49%" alt="Public check page for JUP: Looks OK, with smart money (top traders made $501M), market and holder facts" />
-  <img src="images/check-stock.webp" width="49%" alt="NVDA across issuers: twelve tokenized versions against the median price, Sana's version at +0.26%, thin and mismatched versions set aside" />
+  <img src="images/check-risky.webp" width="32%" alt="Public check page for ASTRA, a token launched that day: Risky, with very little liquidity ($7K) and a young token" />
+  <img src="images/check-token.webp" width="32%" alt="Public check page for JUP: Looks OK, with smart money (top traders made $501M), market and holder facts" />
+  <img src="images/check-stock.webp" width="32%" alt="NVDA across issuers: twelve tokenized versions against the median price, Sana's version at +0.26%, thin and mismatched versions set aside" />
 </p>
 
 ### Token pages and the swap
